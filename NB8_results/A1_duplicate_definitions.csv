@@ -1,0 +1,9 @@
+split,definition,rows,repeats,repeats_within_file,share_%
+train,"all columns, 64-bit",7160831,5119,5119,0.071
+train,"all columns, 32-bit",7160831,2645751,2645424,36.948
+train,"43 features, 64-bit",7160831,5119,5119,0.071
+train,"43 features, 32-bit (paper)",7160831,2645751,2645424,36.948
+test,"all columns, 64-bit",1614182,2065,2065,0.128
+test,"all columns, 32-bit",1614182,721914,721878,44.723
+test,"43 features, 64-bit",1614182,2065,2065,0.128
+test,"43 features, 32-bit (paper)",1614182,721914,721878,44.723

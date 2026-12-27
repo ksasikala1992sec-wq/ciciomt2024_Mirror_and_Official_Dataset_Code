@@ -1,0 +1,4 @@
+model,mean,median,min,max
+LightGBM,0.9476,1.0,0.443,1.0
+XGBoost,0.9536,1.0,0.5334,1.0
+XGBoost without IAT,0.9441,1.0,0.6752,1.0

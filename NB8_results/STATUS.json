@@ -1,0 +1,11 @@
+{
+  "A_duplicates": "done in 1.2 min",
+  "A_per_class": "done in 0.1 min",
+  "B_equal_budget": "done in 16.2 min",
+  "C_block_bootstrap": "done in 0.7 min",
+  "D_leave_one_attack_out": "done in 8.7 min",
+  "E_captures": "done in 17.6 min",
+  "F_perturbation": "done in 1.5 min",
+  "G_unknown_label": "done in 0.0 min",
+  "H_split_files": "done in 0.1 min"
+}

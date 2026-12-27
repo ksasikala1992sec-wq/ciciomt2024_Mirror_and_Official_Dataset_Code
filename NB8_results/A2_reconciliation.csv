@@ -1,0 +1,5 @@
+definition,test_rows,overlap_rows_before_dedup,unique_test,overlap_unique_vectors,clean_test
+"all columns, 64-bit",1614182,357,1612117,195,1611922
+"all columns, 32-bit",1614182,13533,892268,461,891807
+"43 features, 64-bit",1614182,357,1612117,195,1611922
+"43 features, 32-bit (paper)",1614182,13533,892268,461,891807

@@ -1,0 +1,6 @@
+treatment,coverage,accuracy,macro_f1
+Unknown counted as error (paper),1.0,0.3667,0.4893
+Unknown deferred to the detector,1.0,0.8491,0.8476
+Unknown left out (selective),0.4439,0.8261,0.8177
+Detector alone,1.0,0.8895,0.8863
+Detector alone on the flows the agent labelled,0.4439,0.917,0.9006

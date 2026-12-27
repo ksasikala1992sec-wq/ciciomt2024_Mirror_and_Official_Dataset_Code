@@ -1,0 +1,15 @@
+design,features,macro_f1,accuracy,recall_multi_capture_classes
+"same captures, random halves",IAT only,0.8114,0.9449,0.9974
+"same captures, random halves",all features,0.9535,0.9832,0.9995
+"same captures, random halves",without Header_Length,0.9527,0.983,0.9994
+"same captures, random halves",without IAT,0.8449,0.8745,0.8328
+"same captures, random halves",without Magnitue,0.9533,0.9832,0.9995
+"same captures, random halves",without Rate,0.9535,0.9832,0.9995
+"same captures, random halves",without rst_count,0.9527,0.983,0.9995
+unseen captures,IAT only,0.7488,0.7887,0.7162
+unseen captures,all features,0.9464,0.9688,0.973
+unseen captures,without Header_Length,0.9472,0.97,0.9753
+unseen captures,without IAT,0.7956,0.8123,0.7241
+unseen captures,without Magnitue,0.9469,0.9689,0.9731
+unseen captures,without Rate,0.9464,0.9688,0.973
+unseen captures,without rst_count,0.9473,0.9695,0.974
